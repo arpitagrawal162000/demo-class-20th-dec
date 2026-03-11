@@ -1,0 +1,5 @@
+Hello PWskills - we are in first github session:
+
+learning concepts like :
+- repo
+- commit
